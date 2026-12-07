@@ -16388,3 +16388,22 @@
 2026-12-06 13:50:21,822 [INFO]   CityNews 历史: 36 条
 2026-12-06 13:50:21,822 [INFO]   CityNews 完成
 2026-12-06 13:50:21,823 [INFO] 完成。数据存入 /home/runner/work/gaswise/gaswise/gas_prices.csv
+2026-12-06 21:47:33,910 [INFO] ==================================================
+2026-12-06 21:47:33,911 [INFO] 开始抓取  2026-12-06 21:47:33.911072
+2026-12-06 21:47:33,911 [INFO] ==================================================
+2026-12-06 21:47:33,911 [INFO] → 抓取 gaswizard.ca ...
+2026-12-06 21:47:34,319 [INFO]   GasWizard OK: https://gaswizard.trustyalec.workers.dev (219677b)
+2026-12-06 21:47:34,321 [WARNING]   GasWizard: 未找到 ul.single-city-prices
+2026-12-06 21:47:34,322 [INFO] → 抓取 stockr.net ...
+2026-12-06 21:47:36,991 [INFO]   Stockr Playwright OK: https://stockr.trustyalec.workers.dev
+2026-12-06 21:47:37,004 [INFO]   Stockr Tomorrow: 147.9¢ @ 2026-12-07
+2026-12-06 21:47:37,008 [INFO]   Stockr [today] 2026-12-06: 147.9¢ (+0 unchanged)
+2026-12-06 21:47:37,011 [INFO]   Stockr [tomorrow] 2026-12-07: 147.9¢ (+0 unchanged)
+2026-12-06 21:47:37,011 [INFO]   Stockr 完成
+2026-12-06 21:47:37,011 [INFO] → 抓取 toronto.citynews.ca ...
+2026-12-06 21:47:37,011 [INFO]   先访问首页获取 Cloudflare cookie ...
+2026-12-06 21:47:41,104 [INFO]   CityNews: 预测12.7日均价148.9 cent(s)/litre，下降3.0¢
+2026-12-06 21:47:41,107 [INFO]   CityNews 已写入: 2026-12-07 price=148.9 dir=down
+2026-12-06 21:47:41,217 [INFO]   CityNews 历史: 36 条
+2026-12-06 21:47:41,217 [INFO]   CityNews 完成
+2026-12-06 21:47:41,219 [INFO] 完成。数据存入 /home/runner/work/gaswise/gaswise/gas_prices.csv
